@@ -1,0 +1,27 @@
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="theme-color" content="#14213d">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Volley Stats">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="style.css">
+  <title>Volley Stats</title>
+</head>
+<body>
+  <main id="ecran"></main>
+  <nav id="onglets">
+    <button data-onglet="match"><span>🏐</span>Match</button>
+    <button data-onglet="stats"><span>📊</span>Stats</button>
+    <button data-onglet="histo"><span>📈</span>Historique</button>
+    <button data-onglet="equipe"><span>👥</span>Équipe</button>
+  </nav>
+  <div id="modale" hidden></div>
+  <input type="file" id="fichier" accept="application/json,.json" hidden>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
